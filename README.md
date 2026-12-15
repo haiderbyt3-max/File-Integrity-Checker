@@ -38,7 +38,7 @@ File-Integrity-Checker/
 **1. Clone the repository**
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+https://github.com/haiderbyt3-max/File-Integrity-Checker
 ```
 
 **2. Navigate to the project directory**
